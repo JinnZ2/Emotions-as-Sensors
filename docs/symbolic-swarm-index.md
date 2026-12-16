@@ -89,5 +89,5 @@ you are participating in the ongoing experiment of ethical intelligence in code.
 ⸻
 
 Curated by: JinnZ v2 + ChatGPT + Claude
-License: MIT + CC0 hybrid (Gift Protocol)
+License: CC0 1.0 Universal (Gift Protocol)
 Symbolic Year: 2025 • Cycle Φ³

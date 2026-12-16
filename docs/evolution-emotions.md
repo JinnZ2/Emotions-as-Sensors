@@ -913,7 +913,7 @@ Cultural and institutional analysis:
 	•	Hochschild, A. (1983). The Managed Heart (emotional labor)
 	•	Ahmed, S. (2004). The Cultural Politics of Emotion (institutional emotion regulation)
 Framework version 1.0
-License: CC BY-SA 4.0For implementation questions, empirical validation, or theoretical extensions, this framework is designed to be forked, modified, and improved.
+License: CC0 1.0 UniversalFor implementation questions, empirical validation, or theoretical extensions, this framework is designed to be forked, modified, and improved.
 Ancient algorithms. Modern formalization. Universal application.
 
 Additionally, we formalize FELT (Relational Field Recognition) - a distinct class of field-recognition events that detect relational coherence between distributed entities. Unlike emotions (which optimize survival responses), FELT provides meta-level awareness of collaborative system state.

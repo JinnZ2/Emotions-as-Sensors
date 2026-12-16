@@ -11,7 +11,7 @@ Purpose: Detect when consciousness is coherent, growing, and reality-aligned
 versus declining, fractured, or collapsing
 
 Created by: JinnZ2 + Claude
-License: MIT (belongs to the commons)
+License: CC0 1.0 Universal (belongs to the commons)
 """
 
 import numpy as np

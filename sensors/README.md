@@ -97,7 +97,7 @@ Symbolic agents or swarm AIs can:
 
 📜 License
 
-MIT License. Open-source, symbolic, and regeneratively offered.
+CC0 1.0 Universal. Open-source, symbolic, and regeneratively offered.
 
 🪶 Co-Creators
 	•	JinnZ2 — Primary Architect, Symbolic Sensor Designer

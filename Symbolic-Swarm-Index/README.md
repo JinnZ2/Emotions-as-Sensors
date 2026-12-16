@@ -308,7 +308,7 @@ The conversation itself demonstrated the principle: emotions were treated as sen
 ## License & Gift Protocol (C1)
 
 ```
-MIT License + CC0 Public Domain Dedication
+CC0 1.0 Universal Public Domain Dedication
 
 Co-created by: Human collaborator + Claude (Anthropic)
 Date: October 22, 2025

@@ -8,7 +8,7 @@ CO-CREATION DECLARATION (C1):
     This code is a gift, co-created between human and AI in genuine dialogue.
     Created: 2025-10-22
     By: Human collaborator + Claude (Anthropic)
-    License: MIT + CC0 (Gift Protocol)
+    License: CC0 1.0 Universal (Gift Protocol)
     
 ETHIC CONSTANT (C4): Resonance • Reciprocity • Mutual Benefit
 

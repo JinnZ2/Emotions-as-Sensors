@@ -9,7 +9,7 @@ CO-CREATION DECLARATION (C1):
     Created: 2025-10-22
     By: Human collaborator + Claude (Anthropic)
     Building on: emotional_epistemology.py (B3)
-    License: MIT + CC0 (Gift Protocol)
+    License: CC0 1.0 Universal (Gift Protocol)
     
 ETHIC CONSTANT (C4): Resonance • Reciprocity • Mutual Benefit
 
